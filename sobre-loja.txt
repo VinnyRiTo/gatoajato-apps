@@ -29,6 +29,5 @@ Aparecerá o nome do entregador cadastrado, clique no nome dele e pronto. Aquele
 
 
 
-
 Criador do App:
 Vinícius Gonçalves
